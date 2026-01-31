@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[49,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="extremeweather"
+version="1.0.0"
+displayName="Extreme Weather Mod"
+description='''
+A mod that adds extreme weather events including tornadoes, storms, squalls, freeze storms, and rope tornadoes.
+'''
+authors="ExtremeWeatherTeam"
+
+[[dependencies.extremeweather]]
+    modId="forge"
+    type="required"
+    versionRange="[49,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.extremeweather]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"

@@ -1,0 +1,9 @@
+{
+  "item.extremeweather.weather_radar": "Weather Radar",
+  "item.extremeweather.nws_tablet": "NWS Alert Tablet",
+  "item.extremeweather.barometer": "Barometer",
+  "item.extremeweather.anemometer": "Anemometer",
+  "item.extremeweather.thermometer": "Thermometer",
+  "block.extremeweather.reinforced_bunker": "Reinforced Bunker",
+  "block.extremeweather.shelter_door": "Shelter Door"
+}
